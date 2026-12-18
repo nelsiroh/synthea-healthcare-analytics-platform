@@ -3,6 +3,8 @@ Data engineering and analytics platform focused on the healthcare domain, levera
 
 
 # Directory Structure
+
+```text
 synthea-healthcare-analytics-platform/
 ├── .github/
 │   └── workflows/
@@ -37,11 +39,14 @@ synthea-healthcare-analytics-platform/
 │   ├── macros/
 │   └── tests/
 ├── src/
+│   ├── synthea_healthcare_analytics_platform/
 │   ├── ingestion/
 │   └── analytics/
 ├── notebooks/
 ├── tests/
 ├── .gitignore
+├── .python-version
 ├── pyproject.toml
 ├── uv.lock
 └── README.md
+```
