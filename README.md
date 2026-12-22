@@ -1,13 +1,22 @@
 # synthea-healthcare-analytics-platform
 Data engineering and analytics platform focused on the healthcare domain, leveraging Synthea synthetic patient data, Python, Snowflake, and dbt to analyze synthetic cancer diagnosis, treatment, and clinical outcomes.
 
-
-# Directory Structure
+## Directory Structure
 
 ```text
 synthea-healthcare-analytics-platform/
 ├── .github/
 │   └── workflows/
+├── tools/
+│   └── synthea/
+│       └── synthea-with-dependencies.jar
+├── config/
+│   └── synthea.properties
+├── data/
+│   ├── raw/
+│   │   └── synthea/
+│   │       └── csv/
+│   └── simulated/
 ├── terraform/
 │   ├── environment/
 │   │   └── prod/
@@ -40,6 +49,8 @@ synthea-healthcare-analytics-platform/
 │   └── tests/
 ├── src/
 │   ├── synthea_healthcare_analytics_platform/
+│   ├── simulation/
+│   │   └── encounter_replay.py
 │   ├── ingestion/
 │   └── analytics/
 ├── notebooks/

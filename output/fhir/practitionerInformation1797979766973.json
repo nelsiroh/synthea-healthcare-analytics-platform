@@ -1,0 +1,112 @@
+{
+  "resourceType": "Bundle",
+  "type": "batch",
+  "entry": [ {
+    "fullUrl": "urn:uuid:2c1339ee-35ea-3d91-9e31-803dc4e0427c",
+    "resource": {
+      "resourceType": "Practitioner",
+      "id": "2c1339ee-35ea-3d91-9e31-803dc4e0427c",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitioner" ]
+      },
+      "extension": [ {
+        "url": "http://synthetichealth.github.io/synthea/utilization-encounters-extension",
+        "valueInteger": 5
+      } ],
+      "identifier": [ {
+        "system": "http://hl7.org/fhir/sid/us-npi",
+        "value": "9999941492"
+      } ],
+      "active": true,
+      "name": [ {
+        "family": "Johnson679",
+        "given": [ "Savanna736" ],
+        "prefix": [ "Dr." ]
+      } ],
+      "telecom": [ {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-direct",
+          "valueBoolean": true
+        } ],
+        "system": "email",
+        "value": "Savanna736.Johnson679@example.com",
+        "use": "work"
+      } ],
+      "address": [ {
+        "line": [ "42 ASBURY ST" ],
+        "city": "SOUTH HAMILTON",
+        "state": "MA",
+        "postalCode": "019821808",
+        "country": "US"
+      } ],
+      "gender": "female"
+    },
+    "request": {
+      "method": "POST",
+      "url": "Practitioner",
+      "ifNoneExist": "identifier=http://hl7.org/fhir/sid/us-npi|9999941492"
+    }
+  }, {
+    "fullUrl": "urn:uuid:111ea477-8e61-9cf7-d546-90c9c5e883b8",
+    "resource": {
+      "resourceType": "PractitionerRole",
+      "id": "111ea477-8e61-9cf7-d546-90c9c5e883b8",
+      "meta": {
+        "profile": [ "http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitionerrole" ]
+      },
+      "practitioner": {
+        "identifier": {
+          "system": "http://hl7.org/fhir/sid/us-npi",
+          "value": "9999941492"
+        },
+        "display": "Dr. Savanna736 Johnson679"
+      },
+      "organization": {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "5f7663da-4b19-3629-b8f2-fb07d75421d9"
+        },
+        "display": "ESSEX COUNTY PRIMARY CARE"
+      },
+      "code": [ {
+        "coding": [ {
+          "system": "http://nucc.org/provider-taxonomy",
+          "code": "208D00000X",
+          "display": "General Practice Physician"
+        } ],
+        "text": "General Practice Physician"
+      } ],
+      "specialty": [ {
+        "coding": [ {
+          "system": "http://nucc.org/provider-taxonomy",
+          "code": "208D00000X",
+          "display": "General Practice Physician"
+        } ],
+        "text": "General Practice Physician"
+      } ],
+      "location": [ {
+        "identifier": {
+          "system": "https://github.com/synthetichealth/synthea",
+          "value": "786cbf67-35fa-3af2-a759-4c5454b43168"
+        },
+        "display": "ESSEX COUNTY PRIMARY CARE"
+      } ],
+      "telecom": [ {
+        "system": "phone",
+        "value": "9782338120"
+      }, {
+        "extension": [ {
+          "url": "http://hl7.org/fhir/us/core/StructureDefinition/us-core-direct",
+          "valueBoolean": true
+        } ],
+        "system": "email",
+        "value": "Savanna736.Johnson679@example.com",
+        "use": "work"
+      } ]
+    },
+    "request": {
+      "method": "POST",
+      "url": "PractitionerRole"
+    }
+  } ]
+}
