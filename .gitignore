@@ -75,3 +75,10 @@ logs/
 .VolumeIcon.icns
 .com.apple.timemachine.donotpresent
 .DocumentRevisions-V100
+
+# Generated healthcare datasets
+/data/raw/
+/data/simulated/
+
+# Java artifacts
+*.jar
