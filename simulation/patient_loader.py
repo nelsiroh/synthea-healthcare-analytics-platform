@@ -1,0 +1,1 @@
+# Load Synthea patient and encounter records
